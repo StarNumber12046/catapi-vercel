@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.19.5
-        version: 1.19.5(hono@4.10.2)
+        version: 1.19.5(hono@4.11.4)
       '@vercel/blob':
         specifier: ^2.0.0
         version: 2.0.0
       hono:
-        specifier: ^4.10.2
-        version: 4.10.2
+        specifier: ^4.11.4
+        version: 4.11.4
     devDependencies:
       '@types/node':
         specifier: ^20.11.17
@@ -858,8 +858,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  hono@4.10.2:
-    resolution: {integrity: sha512-p6fyzl+mQo6uhESLxbF5WlBOAJMDh36PljwlKtP5V1v09NxlqGru3ShK+4wKhSuhuYf8qxMmrivHOa/M7q0sMg==}
+  hono@4.11.4:
+    resolution: {integrity: sha512-U7tt8JsyrxSRKspfhtLET79pU8K+tInj5QZXs1jSugO1Vq5dFj3kmZsRldo29mTBfcjDRVRXrEZ6LS63Cog9ZA==}
     engines: {node: '>=16.9.0'}
 
   http-errors@1.4.0:
@@ -1485,9 +1485,9 @@ snapshots:
 
   '@fastify/busboy@2.1.1': {}
 
-  '@hono/node-server@1.19.5(hono@4.10.2)':
+  '@hono/node-server@1.19.5(hono@4.11.4)':
     dependencies:
-      hono: 4.10.2
+      hono: 4.11.4
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -2172,7 +2172,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  hono@4.10.2: {}
+  hono@4.11.4: {}
 
   http-errors@1.4.0:
     dependencies:
